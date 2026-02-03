@@ -1,9 +1,12 @@
+xorgproto (2025.1-1+xlibre1) unstable; urgency=medium
+
+  * Fix for Debian Unstable
+
+ -- NexusSfan <nexussfan@duck.com>  Tue, 03 Feb 2026 15:32:23 -0800
+
 xorgproto (2025.1-1) unstable; urgency=medium
 
-  * debian: Set source format to 3.0 (quilt)
-  * Re-import upstream 2024.1 tarball (tarball contents changed)
-  * Merge upstream signing key blocks into single keyring
-  * Backport to Debian 12 (bookworm) and Ubuntu 24.04 (noble)
+  * New upstream release.
 
  -- NexusSfan <nexussfan@duck.com>  Sat, 20 Dec 2025 16:31:17 -0800
 
